@@ -279,6 +279,25 @@
 /* ==========================
    ARTIKEL AUTOSEO
 ========================== */
+
+/* Kalau tiap kartu punya wrapper sendiri, buat wrapper "transparan"
+   supaya kartunya ikut grid induk */
+.autoseo-articles:not(:has(.autoseo-card ~ .autoseo-card)) {
+    display: contents;
+}
+
+/* Buang penempatan paksa dari aturan lain */
+.autoseo-articles > .autoseo-card,
+.autoseo-articles .autoseo-card {
+    grid-column: auto !important;
+    grid-row: auto !important;
+    float: none !important;
+}
+
+.autoseo-articles {
+    grid-auto-flow: row;
+}
+
 .autoseo-articles {
     grid-column: 1 / -1;
     display: grid;
