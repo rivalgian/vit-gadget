@@ -284,6 +284,9 @@
     grid-column: 1 / -1;
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 250px;      /* semua baris tingginya sama */
+    align-items: stretch;
+    align-content: start;       /* baris tidak ditarik melar ke bawah */
     gap: 24px;
     width: 100%;
 }
